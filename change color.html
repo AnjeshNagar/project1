@@ -1,0 +1,19 @@
+<head>
+<title>change text and color example</title>
+</head>
+<body>
+<p id="demo">JavaScript DOM</p>
+<button onclick="changeTextAndColor('I love Javascript','red')">Red Text</button>
+<button onclick="changeTextAndColor('chiya','green')">green Text</button>
+<button onclick="changeTextAndColor('poorva','yellow')">yellow Text</button>
+<button onclick="changeTextAndColor('bye,'orange')">orange Text</button>
+<button onclick="changeTextAndColor('hello','pink')">pink Text</button>
+
+<script>
+function changeTextAndColor(newText, newColor){
+const elem= document.getElementById("demo");
+elem.innerHTML = newText;
+elem.style.color = newColor;
+}
+</script>
+</body>

@@ -1,0 +1,17 @@
+<head>
+<title>History Length Example</title>
+<script>
+function showHistoryLength(){
+alert("Name of pages in your session history:"+history.length);
+}
+</script>
+</head>
+<body>
+<h2>JavaScript History object</h2>
+<button onclick="history.back()">Go Back</button>
+<button onclick="history.forward()">Go forward</button>
+<button onclick="history.go(-2)">Go Back 2 pages</button>
+<button onclick="history.go(2)">Go forward 2 pages</button>
+<br><br>
+<button onclick="showHistoryLenngth()">Show History Length</button>
+</body>

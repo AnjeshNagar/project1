@@ -1,0 +1,17 @@
+<!docktype>
+<html>
+<head>
+<title>javascript</title>
+</head>
+<body>
+<h2>students list</h2>
+<ul id="students"></ul>
+<script>
+const names =["priya","amit","rahul","neha"];
+let output="";
+for(let i=0;i<names.length;i++)
+{output += "<li>" + names[i]+"</li>";
+document.getElementById("students").innerHTML=output;}
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!docktype>
+<head>
+<title>flag card</title>
+<style>
+p{
+border:10px solid transparent;
+padding:15px;
+text-align:center;
+font-size:25px;
+color:darkviolet;
+}
+@keyframes moveandscale{
+0%{
+transform:translatex(0) scale(1);
+background-color:blue;
+}
+50%{
+transform:translatex(200px)scale(2.5);
+background-color:green;
+}
+100%{
+transform: translatex(300px) scale(1.5);
+background-color:red;
+}}
+div{
+width:100px;
+height:100px;
+animation-name:moveandscale;
+animation-duration:5s;
+animation-timing-function:ease-in-out;
+animation-iteration-count:infinite;
+}
+</style>
+</head>
+<body>
+<div><p>hello</p></div>
+</body>
+</html>

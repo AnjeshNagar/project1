@@ -1,0 +1,642 @@
+<!docktype>
+<html>
+<head>
+<title>lets go!</title>
+<style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Typography */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  color:black;
+}
+
+  
+  margin: auto;
+  color:black;
+}
+
+/* Header */
+header {
+  background: #004080;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  float: left;
+  margin-left: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  float: right;
+  margin-right: 20px;
+}
+
+header nav ul li {
+  display: inline;
+  margin-left: 20px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('https://media.istockphoto.com/id/516449022/photo/lady-with-kayak.jpg?s=612x612&w=0&k=20&c=Yp-rzpmY_hbhpbTE38z6toouRKW-lAEN-ZvuWvH8kKE=');
+  padding: 300px 0;
+  text-align: center;
+}
+
+.hero h2 {
+color:white;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+/* Sections */
+.section {
+  padding: 60px 0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+.skills-list li {
+  background: #cce0ff;
+  padding: 20px 20px;
+  border-radius: 5px;
+}
+p{color:white;}
+
+.project {
+  margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #3333;
+  color: #fff;
+  margin-top: 40px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1,
+  header nav ul {
+    float: none;
+    text-align: center;
+  }
+
+  header nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .skills-list {
+    flex-direction: row;
+  }
+
+
+
+
+
+
+
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Typography */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  color:black;
+}
+
+/* Header */
+header {
+  background: #004080;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  float: left;
+  margin-left: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  float: right;
+  margin-right: 20px;
+}
+
+header nav ul li {
+  display: inline;
+  margin-left: 20px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('https://media.istockphoto.com/id/516449022/photo/lady-with-kayak.jpg?s=612x612&w=0&k=20&c=Yp-rzpmY_hbhpbTE38z6toouRKW-lAEN-ZvuWvH8kKE=');
+  padding: 300px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  color:white;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+/* Sections */
+.section {
+  padding: 60px 0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+.skills-list li {
+  background: #cce0ff;
+  padding: 20px 20px;
+  border-radius: 5px;
+}
+p{color:white;}
+
+.project {
+  margin-bottom: 30px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #333;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1,
+  header nav ul {
+    float: none;
+    text-align: center;
+  }
+
+  header nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .skills-list {
+    flex-direction: row;
+  }
+}
+
+.login-container{
+    align-items: center;
+    position: fixed;
+    top: 0; left: 0;
+    min-height: 100vh;
+    width: 100%;
+    background-color:#9adee3;
+    display: flex;
+    justify-content:center;
+}
+.login-container form{
+    margin: 2rem;
+    padding: 1.5rem 2rem;
+    border-radius: .8rem;
+    background: linear-gradient(90deg,#42BFDD,#F0F6F6,#FF66B3,#42BFDD);
+    border: 5px double black;
+    box-shadow: 0 2rem 2rem 1rem;
+}
+.login-container form h3{
+    font-size: 2rem;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 1rem 0;
+    color:black;
+}
+.login-container form .box{
+    width: 80%;
+    padding: 4px ;
+    font-size: .7rem;
+    color: white;
+    border: 3px ridge #4f5cea;
+}
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    background-color:rgb(119, 228, 119);
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color:black;
+    padding: .1rem 1rem;
+    border: .2rem double gold;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 8px;
+}
+.btn:hover{
+    background-color: rgb(22, 210, 97);
+    border-radius: 15px;
+    color: rgb(4, 5, 4);
+}
+
+.heading span{
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 2.5rem;
+    background-color:#39393A;
+    color:#E6E6e6;
+    border-radius: .5rem;
+    justify-content: center;
+}
+
+.heading span .space{
+    background: none;
+}
+.book .row{
+    display: flex;
+    gap: 1.5rem;
+}
+.book .row form{
+    flex: 1 1 40rem ;
+}
+.book .row .image img{
+    height: 430px;
+    width:500px;
+}
+.book .row form{
+    flex: 1 1 40rem ;
+    padding: .5rem;
+    box-shadow: 0 1rem 2rem;
+    border-radius: 1rem;
+}
+.book .row form .inputbox{
+    padding: .4rem 0;
+}
+.book .row form .inputbox input{
+    width:700px;
+    padding: .4rem;
+    border-radius:.5rem;
+    border: 2px ridge pink;
+    font-size: .7rem;
+    color: rgb(8, 8, 9);
+    text-transform: capitalize;
+}
+.book .row form .inputbox h3{
+    font-size: 1rem;
+}
+.btn{
+    font-weight: bold;
+    background-color: rgb(219, 237, 17);
+    border: 3px ridge pink;
+    border-radius:5px;
+}
+.btn:hover{
+    border-radius: 10px;
+    background-color: crimson;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+}
+
+</style>
+</head>
+<body>
+<header>
+    <div class="container">
+      <h2>Lets Go!</h2>
+      <nav>
+        <ul>
+          <li><a href="#About">About</a></li>
+          <li><a href="#Book">Book</a></li>
+          <li><a href="#Pakages">Pakages</a></li>
+          <li><a href="#Services">Services</a></li>
+          <li><a href="#Gallery">Gallery</a></li>
+          <li><a href="#Review">Review</a></li>
+           <li><a href="#Contact">Contact</a></li>
+           <li><a href="#login"><img src="https://fontawesome.com/v7/search?ip=classic&f=classic&s=solid&o=rs"></a></li>
+           <li align="right"><form action="/search" method="get">
+           <input type="search" id="search-bar" name="query" placeholder="Search...">
+           <button type="submit">Search</button>
+            </form></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<section class="hero">
+    <div class="container">
+      <h2>ADVENTURE IS WORTHWHILE</h2>
+      <p>Discover New Places With Us, Adventure Awaits.</p>
+    </div>
+  </section>
+<section id="About" class="section">
+    <div class="container">
+      <h2>About</h2>
+      <pre style="color:black;font-size:15px;font-family:'Segoe UI', sans-serif">Welcome to the Lets Go website, your trusted travel companion for unforgettable journeys.We believe that travel is not just about reaching a destination– it’s about creating memories,
+ exploring cultures, and experiencing the world in a way that leaves you enriched. With years of expertise in the travel industry, we specialize in crafting
+ personalized tour packages, affordabletravel deals, and seamless booking experiences that make your trip hassle-free.
+
+Whether you’re looking for a family vacation, honeymoon escape, corporate tour, or adventure getaway, our dedicated team ensures every detail is taken care of – from transport and 
+accommodationto guided experiences and local support.
+
+🌍 Our Mission
+To make travel simple, safe, and memorable for everyone.
+
+💡 Why Choose Us?
+
+Tailor-made tour packages
+Affordable prices with no hidden costs
+24/7 customer support
+Experienced travel guides and partners
+Commitment to comfort, safety, and satisfaction
+Let us take you places – because your journey matters as much as the destination!</pre>
+    </div>
+
+
+
+
+
+
+
+
+
+<header>
+    <div class="container">
+      <h2>Lets Go!</h2>
+      <nav>
+        <ul>
+          <li><a href="#About">About</a></li>
+          <li><a href="#Book">Book</a></li>
+          <li><a href="#Pakages">Pakages</a></li>
+          <li><a href="#Services">Services</a></li>
+          <li><a href="#Gallery">Gallery</a></li>
+          <li><a href="#Review">Review</a></li>
+          <li><a href="#Contact">Contact</a></li>
+          <li><a href="#login"><i class="fa-solid fa-user"></i></a></li>
+          <li align="right">
+            <form action="/search" method="get">
+              <input type="search" id="search-bar" name="query" placeholder="Search...">
+              <button type="submit">Search</button>
+            </form>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<section class="hero">
+    <div class="container">
+      <h2>ADVENTURE IS WORTHWHILE</h2>
+      <p>Discover New Places With Us, Adventure Awaits.</p>
+    </div>
+</section>
+
+<section id="About" class="section">
+    <div class="container">
+      <h2>About</h2>
+      <pre style="color:black;font-size:15px;font-family:'Segoe UI', sans-serif">Welcome to the Lets Go website, your trusted travel companion for unforgettable journeys. ...
+      </pre>
+    </div>
+</section>
+
+<!--login form container-->
+<div class="login-container">
+  <form action="">
+    <h3>Login <i class="fa-solid fa-users"></i></h3>
+    <input type="email" class="box" placeholder="Enter your email id" required><i class="fa-solid fa-envelope"></i><br><br>
+    <input type="password" class="box" placeholder="Enter your password" required><i class="fa-solid fa-key"></i><br><br>
+    <input type="submit" value="Login now" class="btn"><br><br>
+    <input type="checkbox" id="remember">
+    <label for="remember">Remember me<i class="fa-regular fa-face-smile-wink"></i></label><br>
+    <p>Forget password? <a href="#">Click Here!<i class="fa-solid fa-arrow-left"></i></a></p>
+    <p>Don't have an account? <a href="#">Register Now<i class="fa-solid fa-arrow-left"></i></a></p>
+  </form>
+</div>
+
+<section class="book" id="book">
+  <h1 class="heading">
+      <span>B</span>
+      <span>O</span>
+      <span>O</span>
+      <span>K</span>
+      <span class="space"></span>
+      <span>N</span>
+      <span>O</span>
+      <span>W</span>  <i class="fa-solid fa-plane"></i>
+  </h1>
+  <div class="row">
+      <div class="image">
+          <img src="https://img.freepik.com/premium-photo/world-landmarks-photo-collage-isolated-white-background-travel-tourism-study-around-world-concept-illustration_974729-72933.jpg?w=2000" alt="">
+      </div>
+      <div>
+      <form action="">
+          <div class="inputbox">
+              <h3>Where To <i class="fa-solid fa-location-crosshairs"></i></h3>
+              <input type="text" placeholder="Place Name">
+          </div>
+          <div class="inputbox">
+              <h3>How Many<i class="fa-solid fa-person-dress"></i></h3>
+              <input type="number" placeholder="Number of Guests">
+          </div>
+          <div class="inputbox">
+              <h3>Arrivals <i class="fa-solid fa-plane-arrival"></i></h3>
+              <input type="date">
+          </div>
+          <div class="inputbox">
+              <h3>Departure<i class="fa-solid fa-plane-departure"></i></h3>
+              <input type="date">
+          </div><br>
+          <input type="submit" class="btn" value="Book Now">
+      </form>
+      </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="box-container">
+    <table width="1500px">
+      <tr>
+        <td>
+          <div>
+            <h3>branch locations</h3>
+            <ul>
+              <li><a href="#">India</a></li>
+              <li><a href="#">USA</a></li>
+              <li><a href="#">Japan</a></li>
+              <li><a href="#">France</a></li>
+              <li><a href="#">England</a></li>
+            </ul>
+          </div>
+        </td>
+        <td>
+          <div>
+            <h3>quick links</h3>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">book</a></li>
+              <li><a href="#">packages</a></li>
+              <li><a href="#">services</a></li>
+              <li><a href="#">gallery</a></li>
+              <li><a href="#">review</a></li>
+              <li><a href="#">contact</a></li>
+            </ul>
+          </div>
+        </td>
+        <td>
+          <div>
+            <h3>Follow us!</h3>
+            <ul>
+              <li><a href="#">facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Linkdin</a></li>
+            </ul>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <h1 class="credit">created by <span>Anjesh Nagar, Geetika Borille, Prateek Upadhyay</span></h1>
+  <span>!all rights were reserved!</span>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table>
+<tr>
+<td ><video  autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/BjS0UYb2isx7oz13/videoblocks-shot-back-woman-with-a-backpack-in-cap-walking-on-sunny-autumn-day-look-around-adventure-nature-outdoor-sunlight-enjoying-freedom-sky-sunshine-vacation-wind-trip-travel-slow-motion-close-u__4b7f843e6f6aceeda46464f90462e703__P360.mp4"></video></td>
+<td><video  autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/r9E0QYuleiv25jmq9/videoblocks-the-hikers-walking-to-the-mountain-on-the-sunset-background-slow-motion_bipsmgppn__70cbe0237abf7fb285d0bdf1553f3650__P360.mp4"></video></td></tr>
+<tr><td><video  autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/dFR-e4G/a-kayaker-paddling-in-slow-motion-through-rapids-during-the-icf-wildwater-canoeing-world-championships-11-june-2014-on-river-adda-in-valtellina-italy_vh9pxazwg__2fba2d83afbb4c411a2aeb7c71f65888__P360.mp4"></video></td>
+<td><video  autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/2O0VXeG/videoblocks-adventure-pov-shot-of-family-rafting-down-the-soca-river-in-slovenia_rntesshj7__e1569546022bad35a36695b770a42cbf__P360.mp4"></video></td>
+</tr>
+<tr>
+<td><video autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/HJpjKMlmgiw923pte/videoblocks-silhouette-of-helping-hand-between-two-climber-two-hikers-on-top-of-the-mountain-a-man-helps-a-woman-to-climb-a-sheer-stone-couple-hiking-help-each-other-silhouette-in-mountains-with-sunli__f76ca30354c48be9964b6f50bcd62ab5__P360.mp4"></video></td>
+<td><video autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/V1xq1AADx/videoblocks-three-happy-hipster-young-women-taking-selfie-sitting-in-a-vintage-van-during-a-summer-road-trip-20s-4k_rfmutrbckb__deddaeb84e7c9d229eb061c42f55b25d__P360.mp4"></video></td></tr>
+<tr><td><video autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/SyxJXpREipgtq2dd/videoblocks-pov-of-masculine-and-manly-motorcycle-driver-driving-his-vehicle-through-the-windy-mountain-empty-road-in-beautiful-scenery-on-summer-day-full-of-thrilling-adventures-with-light-leaks-and-__447cd81fecba0b41c610f15b807b73f3__P360.mp4"></video></td>
+<td><video autoplay loop muted playsinline src="https://dm0qx8t0i9gc9.cloudfront.net/watermarks/video/H9v-Lvc8olascqs1d/2023-09-14-s5576-norway-tundra-landscape-aurora-borealis-northern-lights-stars-clouds-timelapse-qdnnhey61q__c59c20ae829de46601263fc177ee573c__P360.mp4"></video></td>
+</tr>
+</table>
+
+
+  
+
+
+    <footer class="footer">
+      <div "class="box-container">
+<table width="1500px">
+<tr>
+<td><div>
+<h3>branch locations<h3>
+<ul><li><a href="#">India</a></li>
+<li><a href="#">USA</a></li>
+<li><a href="#">Japan</a></li>
+<li><a href="#">France</a></li>
+<li><a href="#">England</a></li></ul>
+    </div></td>
+<td ><div>
+<h3>quick links<h3>
+<ul><li><a href="#">About</a></li>
+<li><a href="#">book</a></li>
+<li><a href="#">packages</a></li>
+<li><a href="#">services</a></li>
+<li><a href="#">gallery</a></li>
+<li><a href="#">review</a></li>
+<li><a href="#">contact</a></li></ul>
+    </div></td>
+<td><div>
+<h3 >Follow us!<h3>
+<ul ><li><a href="#">facebook</a></li>
+<li><a href="#">Instagram</a></li>
+<li><a href="#">Twitter</a></li>
+<li><a href="#">Linkdin</a></li></ul>
+    </div></td></tr></table>
+</div>
+<h1 class="credit">created by<span> Anjesh Nagar,Geetika Borille,Prateek Upadhyay</span></h1>
+<span>!all rights were reserved!</span>
+  </footer>
+
+
+
+
+
+
+  

@@ -1,0 +1,22 @@
+<!docktype html>
+<html>
+<head>
+<title>validation</title>
+<script>
+function validateEmail(){
+let email=document.myform.email.value;
+if (email.indexOf("@")===-1||email.indexOf(".")===-1)
+{alert("please enter valid email address");
+return false;
+}
+return true;
+}
+</script>
+</head>
+<body>
+<form name="myform" onsubmit="return validateEmail();">
+Email:<input type="text" name="email"><br><br>
+<input type="submit" value="Register">
+</form>
+</body>
+</html>

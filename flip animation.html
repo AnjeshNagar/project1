@@ -1,0 +1,28 @@
+<!docktype>
+<head>
+<title>flag card</title>
+<style>
+@keyframes flip{
+from{
+transform:rotatey(0deg);
+}
+to{
+transform:rotatey(360deg);
+}
+}
+.flip{
+width:100px;
+height:100px;
+background-color:#e67e22;
+perspective:1000px;
+dispaly:flex;
+justify-content:center;
+align-items:center;
+animation:flip 3s linear infinite;
+}
+}
+</stylE>
+</head>
+<body>
+<div class="flip"></div>
+</body>
